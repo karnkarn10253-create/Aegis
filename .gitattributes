@@ -1,0 +1,6 @@
+# Guarantee correct line endings across Windows and macOS
+*.command text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
